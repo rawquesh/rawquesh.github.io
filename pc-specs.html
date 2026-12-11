@@ -53,6 +53,9 @@
             font-size: 0.95rem;
             color: var(--text-muted);
             margin-bottom: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
         }
 
         .meta-info strong {
@@ -123,6 +126,7 @@
     <h1>PC Parts List</h1>
     <div class="meta-info">
         <span><strong>Build Date:</strong> 20/04/2025</span>
+        <span><strong>Conversion Rate:</strong> 1 USD ≈ ₹92.40</span>
     </div>
 
     <table>
@@ -130,7 +134,8 @@
             <tr>
                 <th>Component</th>
                 <th>Description</th>
-                <th class="price-col">Price</th>
+                <th class="price-col">Price (INR)</th>
+                <th class="price-col">Price (USD)</th>
             </tr>
         </thead>
         <tbody>
@@ -138,51 +143,61 @@
                 <td><span class="component-badge">CPU</span></td>
                 <td>Intel Core Ultra 7 265KF LGA1851 Desktop Processor (5.5 GHz / 20 Cores / 20 Threads)</td>
                 <td class="price-col">₹32,049</td>
+                <td class="price-col">$346.85</td>
             </tr>
             <tr>
                 <td><span class="component-badge">GPU</span></td>
                 <td>PowerColor Hellhound Radeon RX 9070 XT 16GB Graphic Card</td>
                 <td class="price-col">₹71,499</td>
+                <td class="price-col">$773.80</td>
             </tr>
             <tr>
                 <td><span class="component-badge">Motherboard</span></td>
                 <td>Gigabyte Z890 EAGLE WIFI7 LGA 1851 ATX Motherboard (Matte Black)</td>
                 <td class="price-col">₹23,149</td>
+                <td class="price-col">$250.53</td>
             </tr>
             <tr>
                 <td><span class="component-badge">RAM</span></td>
                 <td>Adata XPG Lancer Blade RGB Series 48GB (24GBx2) DDR5 6000MHz Desktop Ram (Black)</td>
                 <td class="price-col">₹14,450</td>
+                <td class="price-col">$156.38</td>
             </tr>
             <tr>
                 <td><span class="component-badge">Storage</span></td>
                 <td>Crucial P3 Plus 1TB PCIe 4.0 NVMe M.2 SSD (Primary)</td>
                 <td class="price-col">₹4,980</td>
+                <td class="price-col">$53.90</td>
             </tr>
             <tr>
                 <td><span class="component-badge">Storage</span></td>
                 <td>Adata Legend 800 1TB Internal SSD (Secondary)</td>
                 <td class="price-col">₹4,545</td>
+                <td class="price-col">$49.19</td>
             </tr>
             <tr>
                 <td><span class="component-badge">CPU Cooler</span></td>
                 <td>MSI MAG CORELIQUID A13 360mm ARGB AIO Liquid CPU Cooler (Black)</td>
                 <td class="price-col">₹6,599</td>
+                <td class="price-col">$71.42</td>
             </tr>
             <tr>
                 <td><span class="component-badge">PSU</span></td>
                 <td>MSI Mag A850GL PCIE5.1 ATX 3.1 Gold Fully Modular SMPS</td>
                 <td class="price-col">₹8,645</td>
+                <td class="price-col">$93.56</td>
             </tr>
             <tr>
                 <td><span class="component-badge">Cabinet</span></td>
                 <td>LIAN LI LANCOOL 207 Compact ATX RGB Gaming Cabinet (Black)</td>
                 <td class="price-col">₹7,299</td>
+                <td class="price-col">$78.99</td>
             </tr>
             <tr class="total-row">
                 <td>Total Cost</td>
                 <td></td>
                 <td class="price-col">₹173,215</td>
+                <td class="price-col">$1,874.61</td>
             </tr>
         </tbody>
     </table>
